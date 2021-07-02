@@ -13,6 +13,7 @@
   * 예약어는 사용할 수 없음
   * '_'를 제외한 특수문자를 사용할 수 없음
   * 숫자는 첫글자에는 사용할 수 없음
+
 * 자료형
   * 정수형(Integer)
     * 소수점이 없는 숫자 데이터
@@ -37,6 +38,7 @@ print(nickname)</code></pre>
     * 거짓 : False
 <pre><code>myName = True
 myName = False</code></pre>
+
 * type함수
   * 변수에 저장된 데이터가 어떤 자료형인지 알기 위해 사용
 <pre><code>print(type(123))
@@ -49,17 +51,48 @@ print(type(True))
 <pre><code>bool(True)
 bool(1)
 </code></pre>
-* 자료형 변환
+
+* 다중 선언
+  * python에서만 가능
+<pre><code>x=y=z=10
+</code></pre>
+
 * Please refer to the [link]() for details.
-* Example File : [01basic]()
+* Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py)
 
 ## 2. I/O
+* 출력
+  * print함수 사용
+  * 자릿수 구분
+<pre><code>million1 = 1000000
+million2 = 1_000_000</code></pre>
+
+* 입력
+  * input함수 사용
+<span><code>name= input('이름을 입력하세요 ')</code></span>
+  * input으로 입력받을 경우 항상 문자형으로 입력받아지므로 정수형, 실수형 데이터가 필요할 때는 형변환 작업이 필요하다.
+<pre><code>one = int(input('정수를 입력해주세요.'))
+two = float(input('실수를 입력해주세요.'))</code></pre>
+
+* 자료형 변환
+  * str() : 정수형 -> 문자형
+<pre><code>str(123)</code></pre>
+
+* 여러개 값 출력하기
+  * + 사용
+  * format함수 사용
+  * formata문자열 사용
+  * f-string사용 (py 3.6부터 지원)
+
+
 * Please refer to the [link]() for details.
-* Example File : [01basic]()
+* Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py)
+* Example File : [ex02](https://github.com/hi-choi/python3/blob/master/ex02.py)
+* Example File : [02operator](https://github.com/hi-choi/python3/blob/master/02operator.py)
 
 ## 3. 연산자
 * Please refer to the [link]() for details.
-* Example File : [02operator]()
+* Example File : [02operator](https://github.com/hi-choi/python3/blob/master/02operator.py)
 
 
 ***
