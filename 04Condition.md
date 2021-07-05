@@ -41,6 +41,8 @@ if age <65 :
 else :
     print('언제든지 구매 가능합니다.')</code></pre>
 
+### **switch문**
+* python에는 switch문이 존재하지 않는다.
 ---------------------------
 Code
 ----
