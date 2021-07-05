@@ -44,7 +44,7 @@ else :
 ---------------------------
 Code
 ----
-python : [02operator](https://github.com/hi-choi/python3/blob/master/03if.py)
+python : [03if](https://github.com/hi-choi/python3/blob/master/03if.py)
 
 Note
 ----
