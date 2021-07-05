@@ -59,7 +59,7 @@ bool(1)
 ---------------------------
 Code
 ----
-python : [29condition.html](https://github.com/hi-choi/python3/blob/master/01basic.py) <br>
+python : [01basic.py](https://github.com/hi-choi/python3/blob/master/01basic.py) <br>
 
 Note
 ----
