@@ -1,6 +1,13 @@
 # **Prologue**
 ## 1. python 개발환경 구축
-* Please refer to the [link]() for details.
+* 파이썬 다운로드 : https://www.python.org/
+* 파이썬 설치 여부 확인 : cmd에서 python 입력해 python이 실행되는지 확인
+* pycharm 다운로드 : https://www.jetbrains.com/ko-kr/pycharm/download/
+  * settings > Editor > General > change foot size with ctril+mouse wheel 체크
+  * settings > Project > Python Interpreter > 설치한 파이썬으로 설정
+* jupyter notebook
+  * 설치 : pycharm 내부 터미널에 pip install jupyter notebook
+  * 실행 : pycharm 내부 터미널에 jupyter notebook
 
 ***
 # **Python Basic**
