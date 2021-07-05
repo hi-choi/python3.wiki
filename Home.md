@@ -17,9 +17,7 @@
 
 ## 2. I/O
 * Please refer to the [link](02IO) for details.
-* Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py)
-* Example File : [ex02](https://github.com/hi-choi/python3/blob/master/ex02.py)
-* Example File : [02operator](https://github.com/hi-choi/python3/blob/master/02operator.py)
+* Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py), [ex02](https://github.com/hi-choi/python3/blob/master/ex02.py), [02operator](https://github.com/hi-choi/python3/blob/master/02operator.py)
 
 ## 3. 연산자
 * Please refer to the [link](03Operator) for details.
@@ -27,7 +25,7 @@
 
 ## 4. 조건문
 * Please refer to the [link](04Condition) for details.
-* Example File : [03if](https://github.com/hi-choi/python3/blob/master/03if.py)
+* Example File : [03if](https://github.com/hi-choi/python3/blob/master/03if.py), [ex08](https://github.com/hi-choi/python3/blob/master/ex08.py)
 
 ***
 # **Python Intermediate**
