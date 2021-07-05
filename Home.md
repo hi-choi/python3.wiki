@@ -27,6 +27,11 @@
 * Please refer to the [link](04Condition) for details.
 * Example File : [03if](https://github.com/hi-choi/python3/blob/master/03if.py), [ex08](https://github.com/hi-choi/python3/blob/master/ex08.py)
 
+## 5. 반복문
+* Please refer to the [link](05Loop) for details.
+* Example File : [04loop](https://github.com/hi-choi/python3/blob/master/03if.py), [ex08](https://github.com/hi-choi/python3/blob/master/04loop.py)
+
+## 6. 
 ***
 # **Python Intermediate**
 
