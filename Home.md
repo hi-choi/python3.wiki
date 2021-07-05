@@ -57,7 +57,7 @@ bool(1)
 <pre><code>x=y=z=10
 </code></pre>
 
-* Please refer to the [link]() for details.
+* Please refer to the [link](01Varaible) for details.
 * Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py)
 
 ## 2. I/O
@@ -121,7 +121,7 @@ print(f'  {name}고객님의 아이디와 비밀번호는 아래와 같습니다
 print(f' 아이디 : {userid}')
 print(f' 비밀번호 : {passwd}')</code></pre>
 
-* Please refer to the [link]() for details.
+* Please refer to the [link](02IO) for details.
 * Example File : [01basic](https://github.com/hi-choi/python3/blob/master/01basic.py)
 * Example File : [ex02](https://github.com/hi-choi/python3/blob/master/ex02.py)
 * Example File : [02operator](https://github.com/hi-choi/python3/blob/master/02operator.py)
