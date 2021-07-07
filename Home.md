@@ -31,7 +31,9 @@
 * Please refer to the [link](05Loop) for details.
 * Example File : [04loop](https://github.com/hi-choi/python3/blob/master/03if.py), [ex08](https://github.com/hi-choi/python3/blob/master/04loop.py)
 
-## 6. 
+## 6. 리스트
+* Please refer to the [link](06List) for details.
+* Example File : [05list](https://github.com/hi-choi/python3/blob/master/05list.py)
 ***
 # **Python Intermediate**
 
