@@ -67,7 +67,7 @@ else:
 ---------------------------
 Code
 ----
-python : [03if](https://github.com/hi-choi/python3/blob/master/04loop.py)<br>
+python : [04loop](https://github.com/hi-choi/python3/blob/master/04loop.py)<br>
 
 Note
 ----
