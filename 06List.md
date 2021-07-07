@@ -55,7 +55,7 @@ print(number)</code></pre>
 listB = [4,5,6]
 listA.extend(listB)</code></pre>
 
-* + : 리스트 연결
+* '+' : 리스트 연결
 <pre><code>listA = [1,2,3]
 listB = [4,5,6]
 listA = listA + listB</code></pre>
@@ -84,6 +84,17 @@ numbers.sort(reverse=True)
 numbers
 numbers.sort(reverse=False)
 numbers</code></pre>
+
+### **리스트 슬라이싱**
+* 리스트명[n:m] : n ~ m-1 까지의 숫자 추출
+<pre><code>alphabet = ['a','b','c','d','e','f','g','h','i','j']
+alphabet[2:5] # 2~4 : c,d,e
+alphabet[0:4] # 0~3 : a,b,c
+alphabet[5:]  # 5~끝 : f,g,h,i,j
+
+alphabet[-4:] # 끝에서 4번째 ~ 끝 : g,h,i,j
+alphabet[:-6] # 처음 ~ 끝에서 5번째 : a,b,c,d
+alphabet[-7:-11:-1] # 역순 출력 : d,c,b,a</code></pre>
 
 
 ---------------------------
